@@ -1,0 +1,57 @@
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="logo-area">
+            <span class="material-symbols-outlined logo-icon">auto_stories</span>
+            <span class="logo-text">SenseFlow</span>
+        </div>
+
+       <nav class="main-nav"> 
+        <button class="nav-item active" (click)="goToEvents()">
+            <span class="material-symbols-outlined">home</span> Início
+        </button>
+
+        <button class="nav-item" (click)="goToEvents()">
+            <span class="material-symbols-outlined">bar_chart</span> Relatórios
+        </button>
+
+        <button class="nav-item" (click)="goToEvents()">
+            <span class="material-symbols-outlined">settings</span> Configurações
+        </button>
+    </nav>
+
+        
+    </aside>
+
+    <main class="content-area">
+
+        <header class="header-toolbar">
+            <div class="user-profile">
+                <span>Olá, Ana!</span>
+            </div>
+        </header>
+
+        <section class="dashboard-grid">
+
+            <div class="card big-card full-width-card">
+                <div class="card-header">
+                    <h2 class="card-title">Fluxo de Pessoas (Tempo Real)</h2>
+                </div>
+
+                <div class="card-body flow-content full-flow-content">
+                    <div class="chart-placeholder line-chart full-chart"></div>
+
+                    <div class="total-indicator">
+                        <div class="circle-chart">
+                            <span class="total-number">358</span>
+                        </div>
+                        <span class="total-label">Entradas Hoje</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
